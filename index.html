@@ -193,7 +193,7 @@ footer p{margin:0 0 4px}
   <div class="hero-inner">
     <p class="eyebrow">❄ 겨울 국내여행 추천 모음</p>
     <h1>국내 여행<br>숙소·놀거리 모음</h1>
-    <p class="sub">스레드에 적힌 <b>번호</b>를 검색해 바로 확인하세요</p>
+    <p class="sub">찾는 <b>지역·숙소명</b>을 검색해 바로 확인하세요</p>
   </div>
 </header>
 
@@ -309,6 +309,12 @@ footer p{margin:0 0 4px}
     var sub = document.createElement('p'); sub.className = 'subline';
     var date = document.createElement('span'); date.textContent = it.date; sub.appendChild(date);
     body.appendChild(sub);
+
+    var urlLine = document.createElement('p');
+    urlLine.className = 'raw-url';
+    urlLine.style.cssText = 'margin:6px 0 0;font-size:11.5px;color:#475569;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;';
+    urlLine.textContent = it.url;
+    body.appendChild(urlLine);
 
     top.appendChild(num); top.appendChild(body);
     card.appendChild(top);
